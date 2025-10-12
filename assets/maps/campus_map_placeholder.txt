@@ -1,0 +1,9 @@
+This is a placeholder for the Adamson University campus map image.
+
+The actual campus map should be placed here as 'campus_map.png' with the following specifications:
+- Format: PNG
+- Recommended size: 800x600 pixels or higher
+- Should show the campus layout with clear gate locations
+- Gates should be marked with their respective names (SV, ST, CS, BED, OZ)
+
+For now, the app will use a placeholder background with interactive gate markers positioned based on the coordinates defined in the CampusGate model.
